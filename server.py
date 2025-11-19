@@ -270,6 +270,5 @@ def delete_feedback(feedback_id):
 def health():
     return jsonify({'status': 'ok', 'db': 'sqlite'}), 200
 
-if __name__ == '__main__':
-    port = int(os.environ.get('PORT', 5000))
-    app.run(host='0.0.0.0', port=port, debug=False)
+# O Gunicorn (WSGI) irá iniciar a aplicação.
+# A variável 'app' é o ponto de entrada.
