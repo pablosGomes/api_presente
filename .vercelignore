@@ -1,0 +1,8 @@
+venv
+__pycache__
+*.pyc
+*.sqlite3
+feedback.db
+start.sh
+Procfile
+README_RENDER_API.md
